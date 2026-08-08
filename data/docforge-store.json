@@ -1,0 +1,13 @@
+[
+  {
+    "id": "c2cf92d3-c1a4-4767-9a00-fd0d932f62b9",
+    "collectorId": "collector_aHR0cHM6Ly9u",
+    "url": "https://nextjs.org/docs",
+    "description": "Extract API references, code samples, and auth examples.",
+    "createdAt": "2026-08-08T10:04:28.362Z",
+    "lastRunAt": "2026-08-08T10:05:01.784Z",
+    "lastHealAt": "2026-08-08T10:04:45.920Z",
+    "status": "healthy",
+    "notes": "Run completed. Ingested 12 chunk(s) into the knowledge base."
+  }
+]
