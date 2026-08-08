@@ -620,7 +620,7 @@ export function ProjectIntakePanel() {
             </Link>
 
             <a
-              href="https://github.com"
+              href="https://github.com/shivasync0/DocForge"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center rounded-xl border border-[#00f076]/40 bg-[#00f076]/10 px-7 py-3.5 text-base font-semibold text-[#00f076] transition-all hover:bg-[#00f076]/20 hover:border-[#00f076]"
@@ -635,7 +635,7 @@ export function ProjectIntakePanel() {
 
           <div className="relative mt-5 flex justify-center">
             <a
-              href="https://github.com"
+              href="https://github.com/shivasync0/DocForge"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub Repository"
@@ -679,10 +679,10 @@ export function ProjectIntakePanel() {
                   <LinkedinIcon className="size-4" />
                 </a>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/shivasync0"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="GitHub"
+                  aria-label="GitHub Profile (shivasync0)"
                   className="flex size-9 items-center justify-center rounded-lg border border-emerald-500/30 bg-emerald-950/30 text-emerald-400 transition hover:bg-emerald-900/50 hover:text-emerald-300"
                 >
                   <GithubIcon className="size-4" />
@@ -712,7 +712,7 @@ export function ProjectIntakePanel() {
                 <ul className="space-y-2 text-slate-400">
                   <li><a href="https://x.com" target="_blank" rel="noopener noreferrer" className="transition hover:text-emerald-400">X (Twitter)</a></li>
                   <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="transition hover:text-emerald-400">LinkedIn</a></li>
-                  <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" className="transition hover:text-emerald-400">GitHub</a></li>
+                  <li><a href="https://github.com/shivasync0/DocForge" target="_blank" rel="noopener noreferrer" className="transition hover:text-emerald-400">GitHub (DocForge)</a></li>
                 </ul>
               </div>
             </div>

@@ -19,6 +19,14 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               <Link href="/" className="transition hover:text-emerald-400">Create</Link>
               <Link href="/dashboard" className="transition hover:text-emerald-400">Dashboard</Link>
               <Link href="/chat" className="transition hover:text-emerald-400">Chat</Link>
+              <a
+                href="https://github.com/shivasync0/DocForge"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition hover:text-emerald-400 flex items-center gap-1.5"
+              >
+                GitHub Repo ↗
+              </a>
               <span className="rounded-full border border-sky-500/30 bg-sky-500/10 px-3 py-1 font-mono text-xs text-sky-400">
                 bdata CLI
               </span>
